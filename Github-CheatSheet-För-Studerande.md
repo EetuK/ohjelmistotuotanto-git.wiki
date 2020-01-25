@@ -1,5 +1,3 @@
-# Github CheatSheet För Studerande
-
 |  |  |
 |--|--|
 | ***Asetukset*** |  |
